@@ -1,0 +1,10 @@
+/config/config.php
+/.env
+/storage/**
+!/storage/**/
+!/storage/**/.gitkeep
+/vendor/
+/*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
